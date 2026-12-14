@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 18th Birthday, Ramisha Tanha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --lavender: #efe9ff;
+      --lavender-deep: #d9cdfa;
+      --peach: #ffe8dc;
+      --peach-deep: #ffd0ba;
+      --rose-gold: #c98a78;
+      --rose-gold-dark: #9e6252;
+      --ivory: #fffdfb;
+      --ink: #2f2428;
+      --muted: #6c5b60;
+      --card-bg: rgba(255, 253, 251, 0.86);
+      --border: rgba(201, 138, 120, 0.24);
+      --shadow: 0 18px 45px rgba(96, 66, 76, 0.10);
+      --shadow-hover: 0 24px 55px rgba(96, 66, 76, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 14%, rgba(217, 205, 250, 0.72), transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(255, 208, 186, 0.72), transparent 44%),
+        radial-gradient(circle at 50% 78%, rgba(244, 224, 248, 0.55), transparent 50%),
+        linear-gradient(160deg, var(--lavender) 0%, var(--ivory) 48%, var(--peach) 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(201, 138, 120, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+      z-index: 0;
+    }
+
+    .shimmer-veil {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(120deg, transparent 20%, rgba(255, 255, 255, 0.35) 50%, transparent 80%);
+      transform: translateX(-100%);
+      animation: veilSweep 9s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    @keyframes veilSweep {
+      0%, 70% { transform: translateX(-100%); }
+      100% { transform: translateX(120%); }
+    }
+
+    .celebration-active {
+      background:
+        radial-gradient(circle at 18% 18%, rgba(255, 214, 170, 0.85), transparent 45%),
+        radial-gradient(circle at 82% 18%, rgba(223, 204, 255, 0.85), transparent 45%),
+        radial-gradient(circle at 50% 65%, rgba(255, 232, 220, 0.9), transparent 55%),
+        linear-gradient(155deg, #f6efff 0%, #fffaf5 50%, #ffe4d6 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    header.topbar {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      margin: 14px auto 0;
+      max-width: 1080px;
+      padding: 0 16px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(255, 253, 251, 0.82);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(96, 66, 76, 0.08);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--rose-gold-dark);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      background: rgba(201, 138, 120, 0.14);
+      color: var(--ink);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      border-radius: 999px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-soft {
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-soft:hover {
+      background: #fff;
+      box-shadow: 0 8px 20px rgba(96, 66, 76, 0.10);
+    }
+
+    .btn-primary {
+      padding: 11px 22px;
+      font-size: 0.92rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--rose-gold), var(--rose-gold-dark));
+      box-shadow: 0 10px 24px rgba(158, 98, 82, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(158, 98, 82, 0.36);
+    }
+
+    .hero {
+      padding: 58px 0 36px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 253, 251, 0.85);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--rose-gold-dark);
+      margin-bottom: 18px;
+      box-shadow: 0 6px 18px rgba(96, 66, 76, 0.06);
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 6.5vw, 4.5rem);
+      line-height: 1.06;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(120deg, #b87462, #8c5998, #c98a78);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-style: italic;
+    }
+
+    .hero-sub {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .countdown-panel {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      padding: 22px;
+      border-radius: 26px;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .countdown-label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--rose-gold-dark);
+      margin-bottom: 14px;
+      letter-spacing: 0.03em;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .time-box {
+      padding: 14px 8px;
+      border-radius: 18px;
+      background: linear-gradient(165deg, rgba(239, 233, 255, 0.72), rgba(255, 232, 220, 0.72));
+      border: 1px solid rgba(201, 138, 120, 0.18);
+    }
+
+    .time-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .time-unit {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    .celebration-banner {
+      display: none;
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(201, 138, 120, 0.18), rgba(217, 205, 250, 0.35));
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .celebration-active .celebration-banner {
+      display: block;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .section-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--rose-gold-dark);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4.5vw, 2.9rem);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-head p {
+      max-width: 580px;
+      margin: 8px auto 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .cake-card {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      border-radius: 30px;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .cake-stage {
+      position: relative;
+      height: 225px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .cake-svg {
+      width: 240px;
+      height: 215px;
+      overflow: visible;
+    }
+
+    .flame {
+      transform-origin: center bottom;
+      animation: flicker 0.35s ease-in-out infinite alternate;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .candles-out .flame {
+      opacity: 0;
+      transform: scale(0.2);
+      animation: none;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1) rotate(-2deg); }
+      100% { transform: scale(1.08) rotate(2.5deg); }
+    }
+
+    .smoke-puff {
+      opacity: 0;
+      fill: rgba(160, 148, 156, 0.55);
+    }
+
+    .candles-out.puffing .smoke-puff {
+      animation: puffRise 1.6s ease-out forwards;
+    }
+
+    @keyframes puffRise {
+      0% { opacity: 0.65; transform: translateY(0) scale(0.7); }
+      100% { opacity: 0; transform: translateY(-42px) scale(1.5); }
+    }
+
+    .cake-status {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      min-height: 24px;
+    }
+
+    .wishes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 18px;
+    }
+
+    .flip-card {
+      perspective: 1100px;
+      height: 228px;
+      cursor: pointer;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 22px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .flip-front {
+      background: linear-gradient(150deg, rgba(255, 253, 251, 0.94), rgba(239, 233, 255, 0.68) 55%, rgba(255, 232, 220, 0.72));
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .flip-card:hover .flip-front {
+      box-shadow: var(--shadow-hover);
+    }
+
+    .flip-back {
+      background: linear-gradient(155deg, #fffdfb 0%, #fff0e8 60%, #f3ecff 100%);
+      transform: rotateY(180deg);
+    }
+
+    .wish-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--rose-gold-dark);
+    }
+
+    .wish-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .wish-hint {
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wish-text {
+      font-size: 0.9rem;
+      line-height: 1.62;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .wish-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--rose-gold-dark);
+      text-align: right;
+    }
+
+    .album-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(260px, 1fr));
+      gap: 28px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 640px) {
+      .album-grid {
+        grid-template-columns: 1fr;
+      }
+      .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .polaroid {
+      background: #fff;
+      padding: 14px 14px 20px;
+      border-radius: 18px;
+      border: 1px solid rgba(201, 138, 120, 0.22);
+      box-shadow: 0 18px 38px rgba(96, 66, 76, 0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 24px 48px rgba(96, 66, 76, 0.17);
+    }
+
+    .photo-slot {
+      position: relative;
+      aspect-ratio: 4 / 4.3;
+      border-radius: 12px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #efe9ff, #ffe8dc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .photo-slot.has-photo img {
+      display: block;
+    }
+
+    .photo-slot.has-photo .photo-placeholder {
+      display: none;
+    }
+
+    .photo-placeholder {
+      padding: 20px;
+      color: var(--muted);
+    }
+
+    .photo-placeholder .icon {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .photo-placeholder strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+
+    .photo-placeholder span {
+      font-size: 0.8rem;
+      line-height: 1.45;
+      display: block;
+    }
+
+    .polaroid-caption {
+      padding-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .polaroid-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .polaroid-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .upload-btn {
+      padding: 7px 12px;
+      font-size: 0.78rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--lavender);
+      color: var(--ink);
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .upload-btn:hover {
+      background: var(--peach);
+    }
+
+    .balloon-box {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 22px;
+      border-radius: 28px;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .balloons-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      min-height: 150px;
+      margin: 18px 0;
+    }
+
+    .balloon-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      animation: floatBalloon 3.2s ease-in-out infinite;
+    }
+
+    .balloon-btn:nth-child(even) {
+      animation-delay: -1.4s;
+    }
+
+    @keyframes floatBalloon {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    .balloon-btn.popped {
+      opacity: 0.18;
+      transform: scale(0.75);
+      animation: none;
+      pointer-events: none;
+    }
+
+    .balloon-body {
+      width: 56px;
+      height: 68px;
+      border-radius: 50% 50% 46% 46%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #fff;
+      box-shadow: inset -6px -8px 14px rgba(0, 0, 0, 0.12), 0 10px 20px rgba(96, 66, 76, 0.14);
+    }
+
+    .balloon-string {
+      width: 1.5px;
+      height: 36px;
+      background: rgba(108, 91, 96, 0.45);
+    }
+
+    .balloon-note {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--rose-gold-dark);
+      min-height: 24px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 20px 56px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+    }
+  </style>
+</head>
+<body>
+  <div class="shimmer-veil"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">Ramisha Tanha • 18</div>
+      <nav class="nav-links">
+        <a href="#cake">Cake</a>
+        <a href="#wishes">18 Wishes</a>
+        <a href="#memory">Memory</a>
+        <a href="#balloons">Balloons</a>
+      </nav>
+      <div class="top-actions">
+        <button class="btn btn-soft" id="tuneBtn" type="button">🎵 Play Tune</button>
+        <button class="btn btn-soft" id="celebrateBtn" type="button">It's Dec 15! 🎉</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">✨ Born December 15, 2008 • Turning 18 ✨</div>
+      <h1>Happy 18th Birthday, <span>Ramisha Tanha</span></h1>
+      <p class="hero-sub">
+        A soft corner of lavender, peach, and rose gold dedicated to your bright chapter ahead—filled with warm wishes for your smile, your peace, and every dream waiting for you.
+      </p>
+
+      <div class="countdown-panel">
+        <div class="countdown-label" id="countdownHeading">Countdown to December 15</div>
+        <div class="countdown-grid">
+          <div class="time-box">
+            <div class="time-num" id="days">00</div>
+            <div class="time-unit">Days</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="hours">00</div>
+            <div class="time-unit">Hours</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="minutes">00</div>
+            <div class="time-unit">Minutes</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="seconds">00</div>
+            <div class="time-unit">Seconds</div>
+          </div>
+        </div>
+        <div class="celebration-banner" id="celebrationBanner">
+          🎂 Happy 18th Birthday, Ramisha Tanha! May your days stay bright, gentle, and full of reasons to smile.
+        </div>
+      </div>
+
+      <div class="hero-cta-row">
+        <a href="#wishes" class="btn btn-primary">Read All 18 Wishes</a>
+        <a href="#memory" class="btn btn-soft">Open Memory Album</a>
+      </div>
+    </section>
+
+    <section id="cake">
+      <div class="section-head">
+        <div class="section-tag">Make A Wish</div>
+        <h2>Your 18th Birthday Cake</h2>
+        <p>Tap the candles or press the button below to blow them out and send a quiet wish into the air.</p>
+      </div>
+
+      <div class="cake-card">
+        <div class="cake-stage" id="cakeStage">
+          <svg class="cake-svg" viewBox="0 0 240 215" aria-label="18th birthday cake">
+            <ellipse cx="120" cy="198" rx="96" ry="12" fill="rgba(201, 138, 120, 0.22)" />
+            <rect x="34" y="128" width="172" height="66" rx="18" fill="#ffe2d4" stroke="#d99b88" stroke-width="2" />
+            <path d="M34 146 Q51 162 68 146 T102 146 T136 146 T170 146 T206 146 L206 136 Q206 128 196 128 L44 128 Q34 128 34 136 Z" fill="#e6dcff" />
+            <rect x="56" y="84" width="128" height="46" rx="14" fill="#f5efff" stroke="#cbbbe8" stroke-width="2" />
+            <path d="M56 98 Q70 112 84 98 T112 98 T140 98 T168 98 L184 98 L184 90 Q184 84 176 84 L64 84 Q56 84 56 90 Z" fill="#ffd4c2" />
+            <text x="120" y="114" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="24" font-weight="700" fill="#9e6252">18</text>
+
+            <!-- Candle 1 -->
+            <rect x="93" y="50" width="10" height="34" rx="4" fill="#d9cdfa" stroke="#9e6252" stroke-width="1.5" />
+            <g class="flame" id="flame1">
+              <path d="M98 33 C104 40 105 47 98 50 C91 47 92 40 98 33 Z" fill="#ffbe55" />
+              <path d="M98 39 C101 43 101 47 98 49 C95 47 95 43 98 39 Z" fill="#fff3b0" />
+            </g>
+            <circle class="smoke-puff" cx="98" cy="40" r="5" />
+
+            <!-- Candle 2 -->
+            <rect x="137" y="50" width="10" height="34" rx="4" fill="#ffd0ba" stroke="#9e6252" stroke-width="1.5" />
+            <g class="flame" id="flame2">
+              <path d="M142 33 C148 40 149 47 142 50 C135 47 136 40 142 33 Z" fill="#ffbe55" />
+              <path d="M142 39 C145 43 145 47 142 49 C139 47 139 43 142 39 Z" fill="#fff3b0" />
+            </g>
+            <circle class="smoke-puff" cx="142" cy="40" r="5" />
+          </svg>
+        </div>
+        <div class="cake-status" id="cakeStatus">Candles are lit—make a wish for Ramisha.</div>
+        <button class="btn btn-primary" id="blowBtn" type="button">🕯️ Blow Out Candles</button>
+      </div>
+    </section>
+
+    <section id="wishes">
+      <div class="section-head">
+        <div class="section-tag">Eighteen Little Notes</div>
+        <h2>18 Wishes For You</h2>
+        <p>Tap any card to flip it over—written gently in Banglish &amp; English for your happiness, your smile, and all your tomorrows.</p>
+      </div>
+      <div class="wishes-grid" id="wishesGrid"></div>
+    </section>
+
+    <section id="memory">
+      <div class="section-head">
+        <div class="section-tag">Two Special Frames</div>
+        <h2>Memory Keepsake</h2>
+        <p>Tap either frame or button to choose a photo from your device and preview it right inside the Polaroid.</p>
+      </div>
+
+      <div class="album-grid">
+        <div class="polaroid">
+          <div class="photo-slot" id="slotBest" onclick="document.getElementById('inputBest').click()">
+            <img id="imgBest" alt="Best Memory preview" />
+            <div class="photo-placeholder">
+              <span class="icon">✨</span>
+              <strong>Add Best Memory Photo</strong>
+              <span>Tap to pick a favorite moment from your phone</span>
+            </div>
+          </div>
+          <input type="file" id="inputBest" accept="image/*" hidden />
+          <div class="polaroid-caption">
+            <div>
+              <div class="polaroid-title">Best Memory ✨</div>
+              <div class="polaroid-sub">A moment that stays close</div>
+            </div>
+            <button class="upload-btn" type="button" onclick="document.getElementById('inputBest').click()">Choose Photo</button>
+          </div>
+        </div>
+
+        <div class="polaroid">
+          <div class="photo-slot" id="slotSmile" onclick="document.getElementById('inputSmile').click()">
+            <img id="imgSmile" alt="Sweet Smile preview" />
+            <div class="photo-placeholder">
+              <span class="icon">🌸</span>
+              <strong>Add Sweet Smile Photo</strong>
+              <span>Tap to pick that bright, unforgettable smile</span>
+            </div>
+          </div>
+          <input type="file" id="inputSmile" accept="image/*" hidden />
+          <div class="polaroid-caption">
+            <div>
+              <div class="polaroid-title">Sweet Smile 🌸</div>
+              <div class="polaroid-sub">May it never fade away</div>
+            </div>
+            <button class="upload-btn" type="button" onclick="document.getElementById('inputSmile').click()">Choose Photo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="balloons">
+      <div class="section-head">
+        <div class="section-tag">Little Surprises</div>
+        <h2>Pop A Pastel Balloon</h2>
+        <p>Tap each balloon to pop it and reveal a small cheerful note.</p>
+      </div>
+      <div class="balloon-box">
+        <div class="balloon-note" id="balloonNote">Tap any balloon to start popping!</div>
+        <div class="balloons-row" id="balloonsRow"></div>
+        <button class="btn btn-soft" id="resetBalloonsBtn" type="button">🎈 Refill Balloons</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Crafted with care for Ramisha Tanha’s 18th Birthday • December 15
+  </footer>
+
+  <script>
+    const wishes = [
+      {
+        title: "Always Stay Happy",
+        tag: "Wish #01",
+        text: "Happy 18th birthday, Ramisha. Tumi jeno sobsomoy happy thako, ajker din ta emon bhabe shuru hok jeno puro bochor ta sudhu bhalo lagay bhore thake."
+      },
+      {
+        title: "That Sweet Smile",
+        tag: "Wish #02",
+        text: "Tomar mukher oi sundor, sweet smile ta jeno kokhono miss na hoy. Even on quiet or heavy days, may something small always bring that smile back."
+      },
+      {
+        title: "Quietly Wishing For You",
+        tag: "Wish #03",
+        text: "Maybe I don't say it loudly every day, but tumi amar onek pochonder ekjon manus—someone I genuinely wish to see shining in every room you walk into."
+      },
+      {
+        title: "Always By Your Side",
+        tag: "Wish #04",
+        text: "Life e jokhon kono chap ba confusion asbe, mone rekho you never have to carry everything alone. Ekta supportive presence sobsomoy tomar pashay ache."
+      },
+      {
+        title: "Peace In Every Step",
+        tag: "Wish #05",
+        text: "Eighteen brings new chapters and big hopes. May Allah keep your heart calm, your mind clear, and your days gentle and stress-free."
+      },
+      {
+        title: "A Soft Place To Lean",
+        tag: "Wish #06",
+        text: "If the world ever feels a bit too loud, I hope you always have a safe, warm space to breathe—and someone who cares enough to listen without judgment."
+      },
+      {
+        title: "Your Smile Matters Most",
+        tag: "Wish #07",
+        text: "Tomar hasi ta dekhte je koto bhalo lage, seta shobday bola jay na. Stay healthy, stay cheerful, and keep that genuine warmth alive."
+      },
+      {
+        title: "Dreams Within Reach",
+        tag: "Wish #08",
+        text: "Eighteen is your doorway to big dreams. Step forward with confidence—I'm quietly cheering for every single goal you set for yourself."
+      },
+      {
+        title: "More Than Just A Wish",
+        tag: "Wish #09",
+        text: "Sometimes a birthday wish is just words, ar kokhono eta hoy karor jonno sotti bhalobasar chowa. I truly hope life treats you with extra kindness."
+      },
+      {
+        title: "Never Feel Alone",
+        tag: "Wish #10",
+        text: "Even when things get busy or distant, tumi jeno kokhono nijek eka na bhavo. Someone is always rooting for your happiness from afar."
+      },
+      {
+        title: "Glowing Through 18",
+        tag: "Wish #11",
+        text: "May this new age bring you confidence, glow, and real peace. Keep smiling like you do—it suits you better than anything else."
+      },
+      {
+        title: "Gentle Encouragement",
+        tag: "Wish #12",
+        text: "Jekono siddhanto ba notun surute bhoy lagle o theme thakbe na. You are capable of so much more than you realize, and I'm always here to support you."
+      },
+      {
+        title: "Unspoken Affection",
+        tag: "Wish #13",
+        text: "Chai to onek kichui—tomar bhalo thaka, tomar hasi, ar jeno tumi sobsomoy safe thako. Indirectly holeo, ei chowa ta sotti onek gehra."
+      },
+      {
+        title: "Bright Mornings Ahead",
+        tag: "Wish #14",
+        text: "May every morning wake you up with a peaceful heart and every evening end with a soft, contented smile on your face."
+      },
+      {
+        title: "Strength & Softness",
+        tag: "Wish #15",
+        text: "Stay strong enough to handle every test, yet soft enough to keep your sweet nature intact. Both sides of you make you special."
+      },
+      {
+        title: "Always Wishing You Well",
+        tag: "Wish #16",
+        text: "Jekhane-i thako, jemon-i thako, tumi jeno sobsomoy bhalo thako—this is the simplest and truest wish held quietly for you."
+      },
+      {
+        title: "Laughter That Stays",
+        tag: "Wish #17",
+        text: "May your days be filled with real laughter, good company, and zero heavy regrets. Your smile is a gift worth protecting."
+      },
+      {
+        title: "Here For Your Tomorrows",
+        tag: "Wish #18",
+        text: "Happy 18th once again, Ramisha. Sob-somoy happy thako, mukher sundor smile ta jeno thake—and know you always have someone wishing the best for you."
+      }
+    ];
+
+    const wishesGrid = document.getElementById("wishesGrid");
+    wishes.forEach((w, idx) => {
+      const num = String(idx + 1).padStart(2, "0");
+      const card = document.createElement("div");
+      card.className = "flip-card";
+      card.setAttribute("role", "button");
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("aria-label", `Wish ${num}: ${w.title}`);
+      card.innerHTML = `
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="wish-num">#${num}</div>
+            <div class="wish-title">${w.title}</div>
+            <div class="wish-hint"><span>Tap to open wish</span><span>↻</span></div>
+          </div>
+          <div class="flip-face flip-back">
+            <div class="wish-text">${w.text}</div>
+            <div class="wish-tag">${w.tag} • Ramisha Tanha</div>
+          </div>
+        </div>
+      `;
+      const toggle = () => card.classList.toggle("flipped");
+      card.addEventListener("click", toggle);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggle();
+        }
+      });
+      wishesGrid.appendChild(card);
+    });
+
+    function getNextDec15() {
+      const now = new Date();
+      let year = now.getFullYear();
+      let target = new Date(year, 11, 15, 0, 0, 0);
+      const isDec15Today = now.getMonth() === 11 && now.getDate() === 15;
+      if (!isDec15Today && now > target) {
+        target = new Date(year + 1, 11, 15, 0, 0, 0);
+      }
+      return { target, isDec15Today };
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      const { target, isDec15Today } = getNextDec15();
+      const heading = document.getElementById("countdownHeading");
+
+      if (isDec15Today) {
+        heading.textContent = "Today is December 15 • Celebrating 18!";
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+        return;
+      }
+
+      heading.textContent = `Countdown to December 15, ${target.getFullYear()}`;
+      const diff = Math.max(0, target - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("days").textContent = String(d).padStart(2, "0");
+      document.getElementById("hours").textContent = String(h).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(m).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(s).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const canvas = document.getElementById("confetti-canvas");
+    const ctx = canvas.getContext("2d");
+    let confettiPieces = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    function launchConfetti(count = 110) {
+      const colors = ["#d89684", "#b89ee8", "#ffc2a8", "#f4a261", "#e9c46a", "#cdb4db"];
+      for (let i = 0; i < count; i++) {
+        confettiPieces.push({
+          x: Math.random() * canvas.width,
+          y: -15 - Math.random() * 160,
+          w: 6 + Math.random() * 6,
+          h: 4 + Math.random() * 5,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          vx: (Math.random() - 0.5) * 3.2,
+          vy: 2 + Math.random() * 4.2,
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.16,
+          life: 1
+        });
+      }
+      if (!animId) runConfetti();
+    }
+
+    function runConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      confettiPieces.forEach((p) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vRot;
+        p.life -= 0.004;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        ctx.restore();
+      });
+      confettiPieces = confettiPieces.filter((p) => p.y < canvas.height + 30 && p.life > 0);
+      if (confettiPieces.length > 0) {
+        animId = requestAnimationFrame(runConfetti);
+      } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        animId = null;
+      }
+    }
+
+    const celebrateBtn = document.getElementById("celebrateBtn");
+    celebrateBtn.addEventListener("click", () => {
+      document.body.classList.toggle("celebration-active");
+      const active = document.body.classList.contains("celebration-active");
+      celebrateBtn.textContent = active ? "Celebrating Dec 15 ✨" : "It's Dec 15! 🎉";
+      if (active) launchConfetti(140);
+    });
+
+    if (getNextDec15().isDec15Today) {
+      document.body.classList.add("celebration-active");
+      celebrateBtn.textContent = "Celebrating Dec 15 ✨";
+      setTimeout(() => launchConfetti(120), 400);
+    }
+
+    const cakeStage = document.getElementById("cakeStage");
+    const blowBtn = document.getElementById("blowBtn");
+    const cakeStatus = document.getElementById("cakeStatus");
+    let blown = false;
+
+    function toggleCandles() {
+      blown = !blown;
+      if (blown) {
+        cakeStage.classList.add("candles-out", "puffing");
+        blowBtn.textContent = "🔥 Relight Candles";
+        cakeStatus.textContent = "Wish sent! May your 18th year bring endless smiles and peace.";
+        launchConfetti(95);
+        setTimeout(() => cakeStage.classList.remove("puffing"), 1700);
+      } else {
+        cakeStage.classList.remove("candles-out", "puffing");
+        blowBtn.textContent = "🕯️ Blow Out Candles";
+        cakeStatus.textContent = "Candles are lit—make a wish for Ramisha.";
+      }
+    }
+
+    blowBtn.addEventListener("click", toggleCandles);
+    document.getElementById("flame1").addEventListener("click", toggleCandles);
+    document.getElementById("flame2").addEventListener("click", toggleCandles);
+
+    function wirePhotoUpload(inputId, slotId, imgId) {
+      const input = document.getElementById(inputId);
+      const slot = document.getElementById(slotId);
+      const img = document.getElementById(imgId);
+      input.addEventListener("change", () => {
+        const file = input.files && input.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          img.src = e.target.result;
+          slot.classList.add("has-photo");
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    wirePhotoUpload("inputBest", "slotBest", "imgBest");
+    wirePhotoUpload("inputSmile", "slotSmile", "imgSmile");
+
+    const balloonItems = [
+      { label: "18", color: "#d4907e", msg: "Eighteen looks bright on you—keep smiling!" },
+      { label: "🌸", color: "#b69ae8", msg: "May your days stay soft, calm, and joyful." },
+      { label: "✨", color: "#e8a894", msg: "Wishing you every gentle blessing ahead." },
+      { label: "💛", color: "#cfa37e", msg: "Your sweet smile makes everything lighter." },
+      { label: "🕊️", color: "#9c8cd4", msg: "You never have to walk your path alone." }
+    ];
+
+    const balloonsRow = document.getElementById("balloonsRow");
+    const balloonNote = document.getElementById("balloonNote");
+
+    function buildBalloons() {
+      balloonsRow.innerHTML = "";
+      balloonNote.textContent = "Tap any balloon to start popping!";
+      balloonItems.forEach((b) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "balloon-btn";
+        btn.innerHTML = `
+          <div class="balloon-body" style="background:${b.color}">${b.label}</div>
+          <div class="balloon-string"></div>
+        `;
+        btn.addEventListener("click", () => {
+          if (btn.classList.contains("popped")) return;
+          btn.classList.add("popped");
+          balloonNote.textContent = b.msg;
+          launchConfetti(26);
+        });
+        balloonsRow.appendChild(btn);
+      });
+    }
+
+    buildBalloons();
+    document.getElementById("resetBalloonsBtn").addEventListener("click", buildBalloons);
+
+    let audioCtx = null;
+    let tuneTimer = null;
+    let isPlaying = false;
+    const tuneBtn = document.getElementById("tuneBtn");
+
+    const melody = [
+      [392.00, 0.35], [392.00, 0.35], [440.00, 0.7], [392.00, 0.7], [523.25, 0.7], [493.88, 1.1],
+      [392.00, 0.35], [392.00, 0.35], [440.00, 0.7], [392.00, 0.7], [587.33, 0.7], [523.25, 1.1],
+      [392.00, 0.35], [392.00, 0.35], [783.99, 0.7], [659.25, 0.7], [523.25, 0.7], [493.88, 0.7], [440.00, 1.1],
+      [698.46, 0.35], [698.46, 0.35], [659.25, 0.7], [523.25, 0.7], [587.33, 0.7], [523.25, 1.3]
+    ];
+
+    function stopTune() {
+      isPlaying = false;
+      clearTimeout(tuneTimer);
+      tuneBtn.textContent = "🎵 Play Tune";
+    }
+
+    function playStep(index) {
+      if (!isPlaying) return;
+      const [freq, dur] = melody[index % melody.length];
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.09, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + dur * 0.92);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + dur);
+
+      tuneTimer = setTimeout(() => playStep(index + 1), dur * 1000);
+    }
+
+    tuneBtn.addEventListener("click", () => {
+      if (isPlaying) {
+        stopTune();
+        return;
+      }
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      isPlaying = true;
+      tuneBtn.textContent = "⏸ Stop Tune";
+      playStep(0);
+    });
+  </script>
+</body>
+</html>
