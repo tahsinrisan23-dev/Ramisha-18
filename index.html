@@ -842,10 +842,10 @@
           </div>
         </div>
 
-        <div class="polaroid">
+                <div class="polaroid">
           <div class="photo-slot" id="slotSmile" onclick="document.getElementById('inputSmile').click()">
-            <img id="imgSmile" src="IMG_20261214_203459.jpg" alt="Sweet Smile preview" />
-            <div class="photo-placeholder">
+            <img id="imgSmile" src="IMG_20261214_203459.jpg" alt="Sweet Smile preview" style="display: block; width: 100%; height: 100%; object-fit: cover;" />
+            <div class="photo-placeholder" id="placeholderSmile" style="display: none;">
               <span class="icon">🌸</span>
               <strong>Add Sweet Smile Photo</strong>
               <span>Tap to pick that bright, unforgettable smile</span>
@@ -860,7 +860,7 @@
             <button class="upload-btn" type="button" onclick="document.getElementById('inputSmile').click()">Choose Photo</button>
           </div>
         </div>
-      </div>
+
     </section>
 
     <section id="balloons">
