@@ -823,23 +823,25 @@
       </div>
 
       <div class="album-grid">
-        <div class="polaroid">
+                <div class="polaroid">
           <div class="photo-slot" id="slotBest" onclick="document.getElementById('inputBest').click()">
-            <img id="imgBest" alt="Best Memory preview" />
-            <div class="photo-placeholder">
+            <img id="imgBest" alt="Best Memory preview" style="display: none;" />
+            <div class="photo-placeholder" id="placeholderBest">
               <span class="icon">✨</span>
-              <strong>Add Best Memory Photo</strong>
-              <span>Tap to pick a favorite moment from your phone</span>
+              <strong>ছবি তো এখনো দিলে না!</strong>
+              <span>তুমি এখনো ওই pic গুলা দাও নাই তাই add করতে পারলাম না—যাইহোক, তোমার সাথে থাকা প্রতিটা মুহূর্তই best ✨</span>
             </div>
           </div>
           <input type="file" id="inputBest" accept="image/*" hidden />
           <div class="polaroid-caption">
             <div>
               <div class="polaroid-title">Best Memory ✨</div>
-              <div class="polaroid-sub">A moment that stays close</div>
+              <div class="polaroid-sub">তোমার সাথে থাকা প্রতিটা মুহূর্তই best</div>
             </div>
             <button class="upload-btn" type="button" onclick="document.getElementById('inputBest').click()">Choose Photo</button>
           </div>
+        </div>
+
         </div>
 
                 <div class="polaroid">
